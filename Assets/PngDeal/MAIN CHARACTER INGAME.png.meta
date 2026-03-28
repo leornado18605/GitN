@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: 643d2b61d5700f043930ed1f1b2ae478
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6037423425852567205
+    second: MAIN CHARACTER INGAME_0
+  - first:
+      213: 4248074447104836267
+    second: MAIN CHARACTER INGAME_1
+  - first:
+      213: 4518100792417573651
+    second: MAIN CHARACTER INGAME_2
+  - first:
+      213: 6723748325768965722
+    second: MAIN CHARACTER INGAME_3
+  - first:
+      213: -8382025068192348134
+    second: MAIN CHARACTER INGAME_4
+  - first:
+      213: -7647620643499802750
+    second: MAIN CHARACTER INGAME_5
+  - first:
+      213: -454567963639460564
+    second: MAIN CHARACTER INGAME_6
+  - first:
+      213: 7168838997761644455
+    second: MAIN CHARACTER INGAME_7
+  - first:
+      213: 5636090375218517003
+    second: MAIN CHARACTER INGAME_8
+  - first:
+      213: -237890609134499520
+    second: MAIN CHARACTER INGAME_9
+  - first:
+      213: -605494363911001766
+    second: MAIN CHARACTER INGAME_10
+  - first:
+      213: -1708875815156380409
+    second: MAIN CHARACTER INGAME_11
+  - first:
+      213: 7722999591580969253
+    second: MAIN CHARACTER INGAME_12
+  - first:
+      213: -717065232913222924
+    second: MAIN CHARACTER INGAME_13
+  - first:
+      213: 7274517012640042428
+    second: MAIN CHARACTER INGAME_14
+  - first:
+      213: 8217916263092269633
+    second: MAIN CHARACTER INGAME_15
+  - first:
+      213: 8280486389588138551
+    second: MAIN CHARACTER INGAME_16
+  - first:
+      213: -1874529196253360304
+    second: MAIN CHARACTER INGAME_17
+  - first:
+      213: 7744899534784577694
+    second: MAIN CHARACTER INGAME_18
+  - first:
+      213: 2764504901137604222
+    second: MAIN CHARACTER INGAME_19
+  - first:
+      213: 2582242347587873670
+    second: MAIN CHARACTER INGAME_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MAIN CHARACTER INGAME_0
+      rect:
+        serializedVersion: 2
+        x: 1957
+        y: 1487
+        width: 163
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae60904e9c39c350800000000000000
+      internalID: 6037423425852567205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAIN CHARACTER INGAME_1
+      rect:
+        serializedVersion: 2
+        x: 2076
+        y: 1498
+        width: 209
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba2091fc33134fa30800000000000000
+      internalID: 4248074447104836267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAIN CHARACTER INGAME_2
+      rect:
+        serializedVersion: 2
+        x: 2302
+        y: 1463
+        width: 167
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31bd5779bb483be30800000000000000
+      internalID: 4518100792417573651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAIN CHARACTER INGAME_3
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 451
+        width: 7
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e26947a7d8f4d50800000000000000
+      internalID: 6723748325768965722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAIN CHARACTER INGAME_4
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 105
+        width: 953
+        height: 1212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18c9ff3c901dab80800000000000000
+      internalID: -8382025068192348134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAIN CHARACTER INGAME_5
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 494
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28fff372b813ed590800000000000000
+      internalID: -7647620643499802750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAIN CHARACTER INGAME_6
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 105
+        width: 900
+        height: 1212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d4ff078dc01b9f0800000000000000
+      internalID: -454567963639460564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAIN CHARACTER INGAME_7
+      rect:
+        serializedVersion: 2
+        x: 2535
+        y: 163
+        width: 944
+        height: 1212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a7dc891615dc7360800000000000000
+      internalID: 7168838997761644455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAIN CHARACTER INGAME_8
+      rect:
+        serializedVersion: 2
+        x: 3566
+        y: 163
+        width: 1002
+        height: 1212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04d5e0c55a673e40800000000000000
+      internalID: 5636090375218517003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAIN CHARACTER INGAME_9
+      rect:
+        serializedVersion: 2
+        x: 4651
+        y: 162
+        width: 1002
+        height: 1243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049032b50c7d2bcf0800000000000000
+      internalID: -237890609134499520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAIN CHARACTER INGAME_10
+      rect:
+        serializedVersion: 2
+        x: 5766
+        y: 154
+        width: 1011
+        height: 1239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a596595851ad897f0800000000000000
+      internalID: -605494363911001766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAIN CHARACTER INGAME_11
+      rect:
+        serializedVersion: 2
+        x: 6898
+        y: 162
+        width: 1011
+        height: 1250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d0958008ad848e0800000000000000
+      internalID: -1708875815156380409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAIN CHARACTER INGAME_12
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 188
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 529aba8d53b9d2b60800000000000000
+      internalID: 7722999591580969253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAIN CHARACTER INGAME_13
+      rect:
+        serializedVersion: 2
+        x: 3084
+        y: 165
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f2bc6748f87c06f0800000000000000
+      internalID: -717065232913222924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAIN CHARACTER INGAME_14
+      rect:
+        serializedVersion: 2
+        x: 6255
+        y: 159
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd02f25ea644f460800000000000000
+      internalID: 7274517012640042428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAIN CHARACTER INGAME_15
+      rect:
+        serializedVersion: 2
+        x: 2939
+        y: 136
+        width: 38
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14235870d47eb0270800000000000000
+      internalID: 8217916263092269633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAIN CHARACTER INGAME_16
+      rect:
+        serializedVersion: 2
+        x: 4030
+        y: 136
+        width: 38
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a9bdadf723ae270800000000000000
+      internalID: 8280486389588138551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAIN CHARACTER INGAME_17
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 116
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f4830b0a55cf5e0800000000000000
+      internalID: -1874529196253360304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAIN CHARACTER INGAME_18
+      rect:
+        serializedVersion: 2
+        x: 2135
+        y: 116
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e904ce7b7196b7b60800000000000000
+      internalID: 7744899534784577694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAIN CHARACTER INGAME_19
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 78
+        width: 38
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e12248f8e7d5620800000000000000
+      internalID: 2764504901137604222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MAIN CHARACTER INGAME_20
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 78
+        width: 38
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b22fbdbb7f5d320800000000000000
+      internalID: 2582242347587873670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MAIN CHARACTER INGAME_0: 6037423425852567205
+      MAIN CHARACTER INGAME_1: 4248074447104836267
+      MAIN CHARACTER INGAME_10: -605494363911001766
+      MAIN CHARACTER INGAME_11: -1708875815156380409
+      MAIN CHARACTER INGAME_12: 7722999591580969253
+      MAIN CHARACTER INGAME_13: -717065232913222924
+      MAIN CHARACTER INGAME_14: 7274517012640042428
+      MAIN CHARACTER INGAME_15: 8217916263092269633
+      MAIN CHARACTER INGAME_16: 8280486389588138551
+      MAIN CHARACTER INGAME_17: -1874529196253360304
+      MAIN CHARACTER INGAME_18: 7744899534784577694
+      MAIN CHARACTER INGAME_19: 2764504901137604222
+      MAIN CHARACTER INGAME_2: 4518100792417573651
+      MAIN CHARACTER INGAME_20: 2582242347587873670
+      MAIN CHARACTER INGAME_3: 6723748325768965722
+      MAIN CHARACTER INGAME_4: -8382025068192348134
+      MAIN CHARACTER INGAME_5: -7647620643499802750
+      MAIN CHARACTER INGAME_6: -454567963639460564
+      MAIN CHARACTER INGAME_7: 7168838997761644455
+      MAIN CHARACTER INGAME_8: 5636090375218517003
+      MAIN CHARACTER INGAME_9: -237890609134499520
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
